@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - top
+  - bottom
+  - left
+  - right
+  - player
+  - Ground
+  - die
+  - water
+  - item
+  - safe
+  - realdie
+  - point1
+  - point2
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - ignore particles
+  - Water
+  - UI
+  - particles
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: background
+    uniqueID: 1127996355
+    locked: 0
+  - name: particles
+    uniqueID: 2960394995
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: spikes
+    uniqueID: 892609133
+    locked: 0
+  - name: above
+    uniqueID: 1100488577
+    locked: 0
+  - name: top
+    uniqueID: 458874821
+    locked: 0
+  - name: overlay
+    uniqueID: 4169282269
+    locked: 0
